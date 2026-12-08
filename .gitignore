@@ -1,0 +1,21 @@
+# Xcode build output and per-user state
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Signing material and secrets: never commit
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+*.xcconfig
+.env
+.env.*
+
+# macOS
+.DS_Store
